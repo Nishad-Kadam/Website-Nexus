@@ -16,6 +16,7 @@ const LINKS = [
   { href: "#stack", label: "STACK" },
   { href: "#gallery", label: "GALLERY" },
   { href: "#team", label: "TEAM" },
+  { href: "#faq", label: "FAQs" },
 ];
 
 export function Navbar() {

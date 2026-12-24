@@ -10,6 +10,7 @@ import { TechStack } from "@/components/site/tech-stack";
 import { AsciiGallery } from "@/components/site/ascii-gallery";
 import { Team } from "@/components/site/team";
 import { Join } from "@/components/site/join";
+import { FaqSection } from "@/components/site/faq-section";
 import { Footer } from "@/components/site/footer";
 import { KonamiEgg } from "@/components/site/konami-egg";
 
@@ -29,6 +30,7 @@ export default function Page() {
         <AsciiGallery />
         <Team />
         <Join />
+        <FaqSection />
       </main>
       <Footer />
     </div>
